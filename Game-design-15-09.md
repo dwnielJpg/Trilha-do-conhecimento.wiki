@@ -1,0 +1,6 @@
+O game design se baseia em três pilares, SEA: 
+S - Sentimentos: Refere-se à forma como os jogadores se emocionam enquanto jogam um jogo. Os designers de jogos se esforçam para criar experiências que evocam uma ampla gama de emoções, como alegria, surpresa, medo, ansiedade, excitação e empatia. O objetivo é envolver emocionalmente os jogadores para tornar o jogo mais imersivo e envolvente.
+
+E - Experiência: O design de jogos se concentra na criação de uma experiência de jogo envolvente e significativa. Isso envolve a construção de mecânicas de jogo interessantes, desafios bem equilibrados, narrativa cativante e uma progressão de jogo que mantém os jogadores envolvidos e motivados. Uma boa experiência de jogo é fundamental para atrair e reter jogadores.
+
+A - Audiência: O público-alvo ou a audiência de um jogo são os jogadores a quem o jogo se destina. Isso inclui considerar fatores como faixa etária, gênero, interesses, plataforma de jogo preferida e muito mais. O conhecimento da audiência ajuda os designers a adaptar o jogo para um grupo específico de jogadores.
